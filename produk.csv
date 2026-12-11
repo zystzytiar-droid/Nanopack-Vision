@@ -1,0 +1,7 @@
+produk,segar_min,segar_max,batas_rusak,arah,umur_ref_hari,Q10,b_O2,b_air,b_UV,b_antimikroba
+Ikan,6.0,6.8,7.0,naik,3,3.0,4,3,2,5
+Daging sapi,5.4,6.2,6.7,naik,5,2.8,5,3,3,4
+Ayam,5.8,6.3,6.7,naik,3,2.8,4,3,2,5
+Udang,6.5,7.2,7.6,naik,2,3.0,4,3,2,5
+Susu pasteurisasi,6.6,6.8,6.3,turun,7,2.5,4,2,5,3
+Tahu,5.8,6.5,5.5,turun,3,2.5,2,4,1,5
